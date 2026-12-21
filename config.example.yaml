@@ -1,0 +1,10 @@
+targets:
+  - 10.0.0.0/24
+  - 172.16.50.10
+
+thresholds:
+  failed_login_limit: 5
+
+paths:
+  zoho_access_logs: "/opt/ManageEngine/ServiceDesk/logs/access_log.*"
+  zyxel_syslog: "/var/log/remote/zyxel.log"
